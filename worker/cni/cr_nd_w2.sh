@@ -1,0 +1,1 @@
+sudo ip route add 10.200.1.0/24 via 192.168.252.16 dev enp0s1

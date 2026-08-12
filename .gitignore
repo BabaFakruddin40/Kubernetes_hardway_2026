@@ -1,0 +1,137 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Editor / temp files
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+
+# Logs
+*.log
+logs/
+nohup.out
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.gz
+*.bz2
+*.xz
+
+# SSH keys
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+authorized_keys
+known_hosts
+
+# OpenSSL / PKI artifacts
+*.crt
+*.csr
+*.srl
+*.der
+*.p12
+*.pfx
+*.cnf
+
+# Kubernetes certificates
+ca.pem
+ca-key.pem
+ca.srl
+admin.pem
+admin-key.pem
+kubernetes.pem
+kubernetes-key.pem
+service-account.pem
+service-account-key.pem
+kube-controller-manager.pem
+kube-controller-manager-key.pem
+kube-scheduler.pem
+kube-scheduler-key.pem
+kube-proxy.pem
+kube-proxy-key.pem
+worker-*.pem
+worker-*-key.pem
+controller-*.pem
+controller-*-key.pem
+
+# Kubeconfigs
+*.kubeconfig
+admin.kubeconfig
+kube-controller-manager.kubeconfig
+kube-scheduler.kubeconfig
+kube-proxy.kubeconfig
+worker-*.kubeconfig
+admin.conf
+kubeconfig
+.kube/
+kubeconfigs/
+
+# Encryption / secrets
+encryption-config.yaml
+encryption-config.yml
+secrets.yaml
+secrets.yml
+
+# Multipass / cloud-init
+cloud-init.yaml
+cloud-init.yml
+user-data
+meta-data
+multipass.yaml
+multipass.yml
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ansible
+*.retry
+ansible.log
+
+# Downloaded tools / binaries
+kubectl
+cfssl
+cfssljson
+etcd
+etcdctl
+containerd
+runc
+crictl
+helm
+cni-plugins-*.tgz
+
+# Build / output
+coverage/
+dist/
+build/
+out/
+tmp/
+
+# Runtime artifacts
+*.pid
+*.sock
